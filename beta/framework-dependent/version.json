@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.5-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.6-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.5/FlowStudio-1.0.0-beta.5-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.6/FlowStudio-1.0.0-beta.6-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "00197d22f29f73157cea6f1767fd3bf4c7308a82a6d289f0d2190bdee107cf14",
+  "exeSha256": "04e16dfb846937f0356d7e171a2eb762337ac89dc40e5496c40008463be1ca0d",
   "exeSizeBytes": 236544,
   "filesCount": 227,
-  "filesSha256": "5b5d855230bcc7f390f1caf52f19518b6875a926bf224fb6f5a53c51815cce41",
+  "filesSha256": "c62016257e6e7588215be32cb03c218c5aaf4353a26f2e7364ede7df098d5d2e",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-09T18:47:26+09:00",
+  "publishedAt": "2026-12-09T21:01:29+09:00",
   "releaseNotes": {
-    "en": "Added equipment attach, deploy and versions, conditional breakpoints, diagnostic replay, model compare tests, timeline monitoring, external AI connection settings, the device view (3D) and the machine package simulator.",
-    "ko": "설비 연결·적용·버전 관리, 조건부 중단점, 운전 진단 재생, 모델 비교 시험, 타임라인 감시, 외부 AI 연결 설정, 설비 보기(3D)와 설비 패키지 시뮬레이터를 추가했습니다."
+    "en": "Fixed Flow Studio closing when Start was pressed with the device view open.",
+    "ko": "설비 보기 창을 연 채로 [시작]을 누르면 Flow Studio가 종료되던 문제를 고쳤습니다."
   },
-  "releaseTag": "v1.0.0-beta.5",
+  "releaseTag": "v1.0.0-beta.6",
   "schemaVersion": 1,
-  "sha256": "025b6ee2dd79d6740c22bcbc398ef2e25f93f9f09146a2846d14b0fb6446ed74",
-  "signature": "8a06525404d7313f28cc5c095000c3b32dda9dcbd3bad85db8aaba4626a8de2543d64defa97c53d0c4c39c1c1d988b818a969211f1b576ed95a39b544a573f83",
+  "sha256": "fcc0b26a4f46e56b55338ad2dbb3d2968c90ac39c4bca404161f651de808947c",
+  "signature": "070ec61c626703d08df52b028bed6e10fc257fd31633cc3167c5c6d43dd907459aaae7d6d2a2a18fea1e824945f003af2f51dbd7515f4fbba70c2a843e59db2f",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 4710218,
-  "version": "1.0.0-beta.5"
+  "sizeBytes": 4710828,
+  "version": "1.0.0-beta.6"
 }
