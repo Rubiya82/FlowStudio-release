@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.7-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.8-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.7/FlowStudio-1.0.0-beta.7-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.8/FlowStudio-1.0.0-beta.8-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "fc72a074893d1350bbaa1de5b953479bb9edf8c131b28119a3f6633e73b61e83",
+  "exeSha256": "7170cfd71b51c87b5bffe2bb46ca9712d5d95efb03e8b1ca709352cb158e424f",
   "exeSizeBytes": 236544,
-  "filesCount": 227,
-  "filesSha256": "5c7f647fd22eed0a88316ffd4b43a29e6080fb901fbdd24eac87a5623bac802f",
+  "filesCount": 243,
+  "filesSha256": "f190bc420eba5c4d2dcb6c487e2167036f216a0438f202f8d240c4bbea3e738a",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-12T12:06:26+09:00",
+  "publishedAt": "2026-12-15T07:24:33+09:00",
   "releaseNotes": {
-    "en": "Shows the Lua line each token is waiting on, and adds saved viewpoints, labels, follow mode and click-to-table linking to the device view. Canvas navigation now follows CAD conventions (wheel pans vertically, Shift+wheel horizontally, Ctrl+wheel zooms, H toggles the hand tool).",
-    "ko": "Lua 스크립트에서 토큰이 기다리는 줄을 표시하고, 설비 보기에 시점 저장·이름표·따라가기와 3D 누르기 연동을 넣었습니다. 화면 조작을 CAD 방식(휠 상하 이동, Shift+휠 좌우, Ctrl+휠 확대, H 이동 도구)으로 바꿨습니다."
+    "en": "Build a simulated cell from a STEP assembly, teach axes, test material transfers and OK/NG cycles, and review potential interference in 3D. For STEP import, use uv and run tools/step-cell/setup.ps1 once.",
+    "ko": "STEP 조립품에서 설비를 구성하고 티칭, 자재 인계, OK·NG 반복 운전과 3D 간섭 후보를 시험할 수 있습니다. 새 STEP 변환은 설치 폴더의 tools/step-cell/setup.ps1로 uv 환경을 한 번 준비하세요."
   },
-  "releaseTag": "v1.0.0-beta.7",
+  "releaseTag": "v1.0.0-beta.8",
   "schemaVersion": 1,
-  "sha256": "6c0c059b467f195c6793d699d985e6fe2ab07a80793b38050e6b624062bd7b02",
-  "signature": "8da2283e0d84001fcd88ac67810a2b4452163baacae891ad8d4cb4d1e00b76b1512e8288d27afebd4fdd1f60d2d68a21b7518c4bc42853f066d0af44cc5ae40b",
+  "sha256": "e6ba897a4b455caf7495729a697825003353287fe598dc59c69fe0a402ae40ce",
+  "signature": "db0e5441fdb1caacd6d78237b76d08e7c58785afcfaad61f8cee9ed115fde1e646ad36c8e5982ad337965e84da83c7621a66c2dbf2cd301f03a2a164382d9e74",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 4733834,
-  "version": "1.0.0-beta.7"
+  "sizeBytes": 4921327,
+  "version": "1.0.0-beta.8"
 }
