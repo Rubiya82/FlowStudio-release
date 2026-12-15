@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.8-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.9-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.8/FlowStudio-1.0.0-beta.8-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.9/FlowStudio-1.0.0-beta.9-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "7170cfd71b51c87b5bffe2bb46ca9712d5d95efb03e8b1ca709352cb158e424f",
+  "exeSha256": "c629ed73aa8b0bdb0f6d01094a33918ffdafd854580dad95229b62184a90f79f",
   "exeSizeBytes": 236544,
   "filesCount": 243,
-  "filesSha256": "f190bc420eba5c4d2dcb6c487e2167036f216a0438f202f8d240c4bbea3e738a",
+  "filesSha256": "8885dc0dbae77c2bfd5b8cff61c89d4b95ae62ac27ad4abedd9c96be5666cf1e",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-15T07:24:33+09:00",
+  "publishedAt": "2026-12-16T00:34:42+09:00",
   "releaseNotes": {
-    "en": "Build a simulated cell from a STEP assembly, teach axes, test material transfers and OK/NG cycles, and review potential interference in 3D. For STEP import, use uv and run tools/step-cell/setup.ps1 once.",
-    "ko": "STEP 조립품에서 설비를 구성하고 티칭, 자재 인계, OK·NG 반복 운전과 3D 간섭 후보를 시험할 수 있습니다. 새 STEP 변환은 설치 폴더의 tools/step-cell/setup.ps1로 uv 환경을 한 번 준비하세요."
+    "en": "STEP material settings, direct teaching, conveyor sensors, multiple routes, parallel sequences and combined servo and cylinder moves. Back up existing cell files before editing.",
+    "ko": "STEP 자재 설정, 직접 티칭, 구간 센서, 복수 경로, 병렬 시퀀스와 다축·실린더 복합 이동을 지원합니다. 기존 설비 구성은 별도로 백업하세요."
   },
-  "releaseTag": "v1.0.0-beta.8",
+  "releaseTag": "v1.0.0-beta.9",
   "schemaVersion": 1,
-  "sha256": "e6ba897a4b455caf7495729a697825003353287fe598dc59c69fe0a402ae40ce",
-  "signature": "db0e5441fdb1caacd6d78237b76d08e7c58785afcfaad61f8cee9ed115fde1e646ad36c8e5982ad337965e84da83c7621a66c2dbf2cd301f03a2a164382d9e74",
+  "sha256": "45312f10c04a9d1fd2503b6d2386d20e9424ebeb07950a2079e5820393e2efaf",
+  "signature": "c4f61bdb7682ec9d2ad47dcb1487501cc0dae7f9cdbe07182bf8b1087370b288c00345d58bc18002bb49ce5fb8ac62a9bfa6a4bfb5ba95194a83dc57b0ddcb69",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 4921327,
-  "version": "1.0.0-beta.8"
+  "sizeBytes": 4942580,
+  "version": "1.0.0-beta.9"
 }
