@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.10-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.11-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.10/FlowStudio-1.0.0-beta.10-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.11/FlowStudio-1.0.0-beta.11-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "623230776a07c00ba185b90d6c8d6f58a7ef0a06454dd36f34eb8e15d1e4da03",
+  "exeSha256": "4a0d6b37e26f762be60703b9e41e356fccc0ace9a2a0aea352b56ef9eebf7c4f",
   "exeSizeBytes": 236544,
   "filesCount": 243,
-  "filesSha256": "8659bc116886fe8de6d1052931968bfd8c3f0eb70da1bf05aded6ea76676a5f5",
+  "filesSha256": "3d0fa0e307b90a7e9c2d9746fc6c3ed65b80aaff3018d342e6461b7b75c41e1a",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-17T15:01:27+09:00",
+  "publishedAt": "2026-12-17T22:22:39+09:00",
   "releaseNotes": {
-    "en": "Adds compound motion inspection, cylinder travel visualization, and Flow runtime interference candidates.",
-    "ko": "복합 기구 간섭 후보 재현과 실린더 중간 행정 표시, Flow 실행 경로 간섭 검사를 추가했습니다."
+    "en": "STEP no-code equipment configuration, stages 20–26",
+    "ko": "STEP 노코드 설비 구성 20~26단계 통합 베타"
   },
-  "releaseTag": "v1.0.0-beta.10",
+  "releaseTag": "v1.0.0-beta.11",
   "schemaVersion": 1,
-  "sha256": "d35ae643cbe70984182be2235814cc65be411682eb74daf0d5527c4a2c8fd340",
-  "signature": "4aab7e7781bcee21dcd47b589529b41edcd272d4eede6c4f3fb116833d45c1205621595f92eda89d73dda95e5807eb1a1a67a6d71506f0a72ece0c76b30f2ee5",
+  "sha256": "76b14682abfb533739049fdb5e9c73e1278a99f665b45f00b43a5841bd99fa38",
+  "signature": "2f7c4fec96645b0c19c52aef03f61e9d037158767ca895ab2d2f8a549635a687e3d203385669f6965fddd8c22815b4acd07c774f8022218298978965f3631980",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 4947884,
-  "version": "1.0.0-beta.10"
+  "sizeBytes": 5124776,
+  "version": "1.0.0-beta.11"
 }
