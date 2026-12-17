@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.9-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.10-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.9/FlowStudio-1.0.0-beta.9-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.10/FlowStudio-1.0.0-beta.10-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "c629ed73aa8b0bdb0f6d01094a33918ffdafd854580dad95229b62184a90f79f",
+  "exeSha256": "623230776a07c00ba185b90d6c8d6f58a7ef0a06454dd36f34eb8e15d1e4da03",
   "exeSizeBytes": 236544,
   "filesCount": 243,
-  "filesSha256": "8885dc0dbae77c2bfd5b8cff61c89d4b95ae62ac27ad4abedd9c96be5666cf1e",
+  "filesSha256": "8659bc116886fe8de6d1052931968bfd8c3f0eb70da1bf05aded6ea76676a5f5",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-16T00:34:42+09:00",
+  "publishedAt": "2026-12-17T15:01:27+09:00",
   "releaseNotes": {
-    "en": "STEP material settings, direct teaching, conveyor sensors, multiple routes, parallel sequences and combined servo and cylinder moves. Back up existing cell files before editing.",
-    "ko": "STEP 자재 설정, 직접 티칭, 구간 센서, 복수 경로, 병렬 시퀀스와 다축·실린더 복합 이동을 지원합니다. 기존 설비 구성은 별도로 백업하세요."
+    "en": "Adds compound motion inspection, cylinder travel visualization, and Flow runtime interference candidates.",
+    "ko": "복합 기구 간섭 후보 재현과 실린더 중간 행정 표시, Flow 실행 경로 간섭 검사를 추가했습니다."
   },
-  "releaseTag": "v1.0.0-beta.9",
+  "releaseTag": "v1.0.0-beta.10",
   "schemaVersion": 1,
-  "sha256": "45312f10c04a9d1fd2503b6d2386d20e9424ebeb07950a2079e5820393e2efaf",
-  "signature": "c4f61bdb7682ec9d2ad47dcb1487501cc0dae7f9cdbe07182bf8b1087370b288c00345d58bc18002bb49ce5fb8ac62a9bfa6a4bfb5ba95194a83dc57b0ddcb69",
+  "sha256": "d35ae643cbe70984182be2235814cc65be411682eb74daf0d5527c4a2c8fd340",
+  "signature": "4aab7e7781bcee21dcd47b589529b41edcd272d4eede6c4f3fb116833d45c1205621595f92eda89d73dda95e5807eb1a1a67a6d71506f0a72ece0c76b30f2ee5",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 4942580,
-  "version": "1.0.0-beta.9"
+  "sizeBytes": 4947884,
+  "version": "1.0.0-beta.10"
 }
