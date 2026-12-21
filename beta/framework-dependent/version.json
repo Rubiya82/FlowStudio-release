@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.11-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.12-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.11/FlowStudio-1.0.0-beta.11-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.12/FlowStudio-1.0.0-beta.12-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "4a0d6b37e26f762be60703b9e41e356fccc0ace9a2a0aea352b56ef9eebf7c4f",
+  "exeSha256": "4a4e49f8532f5ca268ada9571d5a8ad7dc0570876c7d55fe36beea61abb84132",
   "exeSizeBytes": 236544,
-  "filesCount": 243,
-  "filesSha256": "3d0fa0e307b90a7e9c2d9746fc6c3ed65b80aaff3018d342e6461b7b75c41e1a",
+  "filesCount": 247,
+  "filesSha256": "174a4588f2a815d25c3420fc69b0b4c054051e3c73e5c3c960be017f322f6177",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-17T22:22:39+09:00",
+  "publishedAt": "2026-12-21T06:35:42+09:00",
   "releaseNotes": {
-    "en": "STEP no-code equipment configuration, stages 20–26",
-    "ko": "STEP 노코드 설비 구성 20~26단계 통합 베타"
+    "en": "Review photo and STEP mappings, verify AI repair candidates and restore approved project files.",
+    "ko": "사진과 STEP의 장치 연결, AI 수정 후보 재시험·승인·복구와 Pick & Place 시뮬레이션 예제를 추가했습니다."
   },
-  "releaseTag": "v1.0.0-beta.11",
+  "releaseTag": "v1.0.0-beta.12",
   "schemaVersion": 1,
-  "sha256": "76b14682abfb533739049fdb5e9c73e1278a99f665b45f00b43a5841bd99fa38",
-  "signature": "2f7c4fec96645b0c19c52aef03f61e9d037158767ca895ab2d2f8a549635a687e3d203385669f6965fddd8c22815b4acd07c774f8022218298978965f3631980",
+  "sha256": "f1bfd2d921066d355ae2f3aaf169c5615b8d1250041587c179dd5be62998f07e",
+  "signature": "370c2cefb01d86fe5b1700132768044dda344b778cbc22e12e19cd7b97d1988ec290f434b94c3979e81cfec232ded12eac683e3aa8b69547553aff319657abec",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 5124776,
-  "version": "1.0.0-beta.11"
+  "sizeBytes": 5214341,
+  "version": "1.0.0-beta.12"
 }
