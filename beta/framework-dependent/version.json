@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.13-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.15-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.13/FlowStudio-1.0.0-beta.13-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.15/FlowStudio-1.0.0-beta.15-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "67d1a257d7b17bb648944ea9d865c44c958fb44a8a5676ba11165a2aeb79340b",
+  "exeSha256": "045b7116eb9ab1c82256cedca153f05d48c244dbcaed5be8df5e894a03a742b3",
   "exeSizeBytes": 236544,
-  "filesCount": 281,
-  "filesSha256": "79e083fa0424bf32d73881cdd19ab52762df4e0a26ba153d5a27045460677f99",
+  "filesCount": 323,
+  "filesSha256": "35c80174241bffc99477704ed99795e4090cacc3ccc3dda72808d389c0c25648",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-24T19:38:29+09:00",
+  "publishedAt": "2026-12-24T23:56:59+09:00",
   "releaseNotes": {
-    "en": "Adds AI chat with Claude Code and Codex inside Studio (model and effort selection, sign-in), device declarations and response tests without C++, transfer machines built from a photo, retained variables and alarm history. Beta for simulation use.",
-    "ko": "Studio 안에서 Claude Code·Codex와 대화하며 시퀀스를 고치는 AI 대화(모델·추론 수준 선택, 로그인)를 추가했습니다. C++ 없이 동작을 선언하고 응답을 시험할 수 있고, 사진으로 이송 설비를 만들어 시뮬레이션할 수 있습니다. 유지 변수 보존과 알람 이력을 지원합니다. 시뮬레이션용 베타입니다."
+    "en": "Turn a set of nodes into a reusable block (sub flow), add, rename and remove units, and draw group boxes. Split the graph view side by side or stacked. Added hover help, wire end names and alignment of several nodes. Projects that use blocks need an equipment program with the new engine (API v15).",
+    "ko": "노드 묶음을 블록(서브 플로우)으로 만들어 여러 곳에 쓰고, 유닛 추가·이름 변경·삭제와 묶음 상자를 화면에서 할 수 있습니다. 그래프 화면을 좌우·상하로 나눠 볼 수 있고, 마우스 오버 도움말, 선 양쪽 이름 표시, 여러 노드 정렬을 추가했습니다. 블록을 쓴 프로젝트는 새 엔진(API v15)이 든 설비 프로그램에서만 열립니다."
   },
-  "releaseTag": "v1.0.0-beta.13",
+  "releaseTag": "v1.0.0-beta.15",
   "schemaVersion": 1,
-  "sha256": "944ac6648877937546b83ec90227375a8586a76cc76343cc478562fc046589ed",
-  "signature": "cda29e3b219363cab616be7acdc1956cb88e0272308bb4991c0a77422d2d3ff7b534443ad175962ae1ba3ca30ef8ac6c5656b996839666ba21e99244cb92dccb",
+  "sha256": "fcf799e2e04aeea757cd9b57f107bfc90d3d0398f459570ae9f84cca665c4412",
+  "signature": "49b76723d80241a9d24a0016654334fcc026c05b0cf1485133fd076767051c49c45c9117fc149cfe538712df362273602a411a8f550dffd0bdf62a578472157e",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 5524326,
-  "version": "1.0.0-beta.13"
+  "sizeBytes": 5638892,
+  "version": "1.0.0-beta.15"
 }
