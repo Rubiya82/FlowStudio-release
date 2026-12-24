@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.12-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.13-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.12/FlowStudio-1.0.0-beta.12-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.13/FlowStudio-1.0.0-beta.13-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "4a4e49f8532f5ca268ada9571d5a8ad7dc0570876c7d55fe36beea61abb84132",
+  "exeSha256": "67d1a257d7b17bb648944ea9d865c44c958fb44a8a5676ba11165a2aeb79340b",
   "exeSizeBytes": 236544,
-  "filesCount": 247,
-  "filesSha256": "174a4588f2a815d25c3420fc69b0b4c054051e3c73e5c3c960be017f322f6177",
+  "filesCount": 281,
+  "filesSha256": "79e083fa0424bf32d73881cdd19ab52762df4e0a26ba153d5a27045460677f99",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-21T06:35:42+09:00",
+  "publishedAt": "2026-12-24T19:38:29+09:00",
   "releaseNotes": {
-    "en": "Review photo and STEP mappings, verify AI repair candidates and restore approved project files.",
-    "ko": "사진과 STEP의 장치 연결, AI 수정 후보 재시험·승인·복구와 Pick & Place 시뮬레이션 예제를 추가했습니다."
+    "en": "Adds AI chat with Claude Code and Codex inside Studio (model and effort selection, sign-in), device declarations and response tests without C++, transfer machines built from a photo, retained variables and alarm history. Beta for simulation use.",
+    "ko": "Studio 안에서 Claude Code·Codex와 대화하며 시퀀스를 고치는 AI 대화(모델·추론 수준 선택, 로그인)를 추가했습니다. C++ 없이 동작을 선언하고 응답을 시험할 수 있고, 사진으로 이송 설비를 만들어 시뮬레이션할 수 있습니다. 유지 변수 보존과 알람 이력을 지원합니다. 시뮬레이션용 베타입니다."
   },
-  "releaseTag": "v1.0.0-beta.12",
+  "releaseTag": "v1.0.0-beta.13",
   "schemaVersion": 1,
-  "sha256": "f1bfd2d921066d355ae2f3aaf169c5615b8d1250041587c179dd5be62998f07e",
-  "signature": "370c2cefb01d86fe5b1700132768044dda344b778cbc22e12e19cd7b97d1988ec290f434b94c3979e81cfec232ded12eac683e3aa8b69547553aff319657abec",
+  "sha256": "944ac6648877937546b83ec90227375a8586a76cc76343cc478562fc046589ed",
+  "signature": "cda29e3b219363cab616be7acdc1956cb88e0272308bb4991c0a77422d2d3ff7b534443ad175962ae1ba3ca30ef8ac6c5656b996839666ba21e99244cb92dccb",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 5214341,
-  "version": "1.0.0-beta.12"
+  "sizeBytes": 5524326,
+  "version": "1.0.0-beta.13"
 }
