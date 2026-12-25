@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.17-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.18-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.17/FlowStudio-1.0.0-beta.17-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.18/FlowStudio-1.0.0-beta.18-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "a3416d5235c083b608c7d5e76155e97f6e84e9dc545982ab5693c4d157b75852",
+  "exeSha256": "aa6b2824f027f9a7f879b591ab54de0122ac28872211ecd9dd3115a65f61f921",
   "exeSizeBytes": 236544,
   "filesCount": 323,
-  "filesSha256": "d2d3f889bbbe07f5d02827e9deee648ba0050d3fc65e6dce417e9c4133f2b11f",
+  "filesSha256": "bf2de33cb495ac69cda0b957693ea1f023c6b48cb55d48b220aeab9f275ef52a",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-25T17:59:06+09:00",
+  "publishedAt": "2026-12-25T21:21:00+09:00",
   "releaseNotes": {
-    "en": "Choose device actions, variables and conditions for a node from lists and build a sequence without writing Lua. Functions you wrote are never changed. Create a missing function with one button, clean up unused generated functions, and see how often and when each wire was last passed.",
-    "ko": "노드에서 장치 동작, 변수, 조건을 목록에서 골라 Lua를 쓰지 않고 시퀀스를 만들 수 있습니다. 직접 쓴 함수는 고치지 않습니다. 없는 함수를 단추로 만들고, 안 쓰는 자동 함수를 정리하고, 선마다 지나간 횟수와 마지막 시각을 볼 수 있습니다."
+    "en": "A failed save no longer damages the original files, and unsaved edits are copied to this PC every 10 seconds. After an unexpected exit, Studio offers to recover them. Adds a recent projects list, and asks about unsaved edits before opening another project or connecting to equipment.",
+    "ko": "저장이 도중에 실패해도 원래 파일을 지키고, 저장하지 않은 편집을 10초마다 이 PC에 복구본으로 남깁니다. Studio가 갑자기 꺼지면 다시 열 때 복구할지 묻습니다. 최근 프로젝트 목록이 생겼고, 다른 프로젝트를 열거나 설비에 연결하기 전에 저장할지 묻습니다."
   },
-  "releaseTag": "v1.0.0-beta.17",
+  "releaseTag": "v1.0.0-beta.18",
   "schemaVersion": 1,
-  "sha256": "abb12e9ee2edb43115cf7ea52bd1557672006b812dfab7a122537548fd9c4b1b",
-  "signature": "abfbbaf9a3a446e45e523613af96deea624deaf32b8cda7917de89d5bf546da5cf2898cd473edc36167fd4bc82e2c1bcfd124d2a124961d1dec984663ede660d",
+  "sha256": "2f07890e4bc2c1590669f2d84a8d00cfcdbd015269e6fd3acb32cd425b02f4e4",
+  "signature": "237c891bb2b9706ebb07124df88679af98eebe0335188c789641373da46df3f4399edfb353758079d872c7e354ec158fbb27d40e2c90e701607c26e6f66ebfe9",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 5742328,
-  "version": "1.0.0-beta.17"
+  "sizeBytes": 5758917,
+  "version": "1.0.0-beta.18"
 }
