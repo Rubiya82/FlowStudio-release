@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.19-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.20-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.19/FlowStudio-1.0.0-beta.19-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.20/FlowStudio-1.0.0-beta.20-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "e9eadb5198efeb40e8096ae793534f3c91b1ea0000e339b124aac563cadf5ec0",
+  "exeSha256": "79c23d288bf53013df418a4141b05d3a608044b82493465bdc2a3e5a34119826",
   "exeSizeBytes": 236544,
   "filesCount": 323,
-  "filesSha256": "042b7121a84a915089cc0953d2d3e32126a80bc33836f753eb4655597f5d3955",
+  "filesSha256": "5f87153451b448f3700dc0cb7d7d7893a1d32d108e3de6cc048413f0e9994219",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-26T19:30:16+09:00",
+  "publishedAt": "2026-12-26T23:20:55+09:00",
   "releaseNotes": {
-    "en": "Attach problems, nodes, run results and pictures to the AI chat. You review everything before sending, and pictures are confirmed every time. Generates a C++ registration skeleton from declared devices, compares it with the equipment, and blocks deployment while devices are not implemented.",
-    "ko": "오류, 노드, 실행 결과, 그림을 AI 대화에 바로 붙여 물을 수 있습니다. 보내기 전에 내용을 확인하고, 그림은 보낼 때마다 묻습니다. 선언한 동작으로 C++ 등록 코드 뼈대를 만들고 설비 등록과 비교하며, 구현하지 않은 장치가 남은 설비에는 적용을 막습니다."
+    "en": "Describe a machine in an empty project and the AI proposes the devices it needs; only the ones you pick are declared, then it builds the sequence. Creating STEP and photo projects now waits when another program briefly holds the folder.",
+    "ko": "빈 프로젝트에서 설비를 말로 설명하면 AI가 필요한 장치를 제안하고, 고른 것만 선언에 넣어 시퀀스를 만듭니다. 폴더를 다른 프로그램이 잠깐 쓰고 있어도 STEP·사진 설비 프로젝트를 만듭니다."
   },
-  "releaseTag": "v1.0.0-beta.19",
+  "releaseTag": "v1.0.0-beta.20",
   "schemaVersion": 1,
-  "sha256": "63bf6339a996c757131972a6845c9a2111f4cf938fc0079cf4d4d8f9557af228",
-  "signature": "4704cd8acc8138fe3bee4c51d1abf849a9452f27e73e047b3301adadb74e9845c7796d9412dd1ff039ae570376a958572fb69ede7319312d2aafbe7a564cdf73",
+  "sha256": "47e21c87f98dbccbc696ca4c13de239026958926792115f295a8f7e7fba876ba",
+  "signature": "59d61023ed0ccc4e1af96146bcd6b54c111648a0e43ad5b82a534dc0a093b6e015ac748635240e97a3349e3d07828d7d3dd6e0a3224a09a472cb6e7728ffce99",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 5787065,
-  "version": "1.0.0-beta.19"
+  "sizeBytes": 6041273,
+  "version": "1.0.0-beta.20"
 }
