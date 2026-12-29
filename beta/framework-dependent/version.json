@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.21-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.22-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.21/FlowStudio-1.0.0-beta.21-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.22/FlowStudio-1.0.0-beta.22-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "4dab6b49daa365da6798a7e6485f7825aff940464793575c334c47cc0d3ec011",
+  "exeSha256": "15ffa42a1d80f0f296f6eca73b5e77834e769d042ea3b5f0e99d874a436f82ed",
   "exeSizeBytes": 236544,
   "filesCount": 423,
-  "filesSha256": "bcad8c60c8e61cd55a502d42193ba1f32c24cba9dc830df29bc281618bb2c4e7",
+  "filesSha256": "6d1a365a7b9c861424a5139b0076d846c590bf43144c8796834e1ff71c93b667",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-27T23:55:15+09:00",
+  "publishedAt": "2026-12-29T09:47:11+09:00",
   "releaseNotes": {
-    "en": "Blocks take input and output values, Branch splits into several cases, Step exits by result, and one node waits for several signals. Units that use these need the equipment engine updated to this version.",
-    "ko": "블록에 입력 값과 출력 값을 두고, Branch를 여러 갈래로 나누고, Step에서 결과별로 나가고, 신호 여러 개를 한 노드에서 기다립니다. 새 기능을 쓴 유닛을 설비에서 열려면 설비 엔진도 이 버전으로 올려야 합니다."
+    "en": "Three-axis X-Y-Z machines now get the lift, transfer and lower sequence automatically, with an interference check before saving. The equipment engine API stays at v16, as in beta.21.",
+    "ko": "X·Y·Z 3축 설비에서도 올리고, 옮기고, 내리는 순서를 자동으로 만들고 저장 전에 간섭을 검사합니다. 설비 엔진은 beta.21과 같은 API v16입니다."
   },
-  "releaseTag": "v1.0.0-beta.21",
+  "releaseTag": "v1.0.0-beta.22",
   "schemaVersion": 1,
-  "sha256": "48f363d300dbf400e864d18dc824b9eccf627eed82ac18af6c3f8fc41396cdb0",
-  "signature": "5d54ef9c7a958c1c79267473490db276b85bcd3122fc58d49e98072318b3e43f9ebce50595323ad8684fd4f58351428df3b38c314af7a9c4ff683318779864fc",
+  "sha256": "12a125cb193ddb82beedd7779be4d39574e16a6d28d039067eb48b5e2d36e74f",
+  "signature": "4c832027b7cdc49242f3f2b0c8c4bb4de5b351af4fc3dc66d11f27c9d98c3447ae7719443eacd009c5468b933e4d6e95371883f943d45cd0bf3c37934897a504",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 6193181,
-  "version": "1.0.0-beta.21"
+  "sizeBytes": 6194427,
+  "version": "1.0.0-beta.22"
 }
