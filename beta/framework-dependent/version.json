@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.22-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.23-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.22/FlowStudio-1.0.0-beta.22-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.23/FlowStudio-1.0.0-beta.23-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "15ffa42a1d80f0f296f6eca73b5e77834e769d042ea3b5f0e99d874a436f82ed",
+  "exeSha256": "a48bacfe6bd7dfeaf7ad0c00bdc9969f15ff5bd6733e85c49c5c5c8c90e1ada3",
   "exeSizeBytes": 236544,
-  "filesCount": 423,
-  "filesSha256": "6d1a365a7b9c861424a5139b0076d846c590bf43144c8796834e1ff71c93b667",
+  "filesCount": 425,
+  "filesSha256": "77f7215645258740afdab9ab7754762a191ea5ab832045396687427d8b6fbe37",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-29T09:47:11+09:00",
+  "publishedAt": "2026-12-31T15:23:56+09:00",
   "releaseNotes": {
-    "en": "Three-axis X-Y-Z machines now get the lift, transfer and lower sequence automatically, with an interference check before saving. The equipment engine API stays at v16, as in beta.21.",
-    "ko": "X·Y·Z 3축 설비에서도 올리고, 옮기고, 내리는 순서를 자동으로 만들고 저장 전에 간섭을 검사합니다. 설비 엔진은 beta.21과 같은 API v16입니다."
+    "en": "STEP machine simulation gains material physics, per-part colliders, a cylinder tab and sensor fault tests. Fixes the update TLS error shown when the certificate revocation server cannot be reached. The equipment engine API stays at v16, as in beta.22.",
+    "ko": "STEP 설비 시뮬레이션에 자재 물리, 부품별 콜라이더, 실린더 탭과 감지 고장 시험을 더했고, 인증서 확인 서버에 접속하지 못할 때 나던 업데이트 TLS 오류를 고쳤습니다. 설비 엔진은 beta.22와 같은 API v16입니다."
   },
-  "releaseTag": "v1.0.0-beta.22",
+  "releaseTag": "v1.0.0-beta.23",
   "schemaVersion": 1,
-  "sha256": "12a125cb193ddb82beedd7779be4d39574e16a6d28d039067eb48b5e2d36e74f",
-  "signature": "4c832027b7cdc49242f3f2b0c8c4bb4de5b351af4fc3dc66d11f27c9d98c3447ae7719443eacd009c5468b933e4d6e95371883f943d45cd0bf3c37934897a504",
+  "sha256": "26a7012af25270c43d698cebd65d751df0532dcf32729aba97c8a26a7c900c06",
+  "signature": "5fac949dddab2e1eacf6b688218ca4d425c2db14c3e3f62ca2cc4c1bac67a0901bb617ff8717ddeecb2a1b660788490b6961aa3a19d83a48c35037475ea6ca91",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 6194427,
-  "version": "1.0.0-beta.22"
+  "sizeBytes": 7546670,
+  "version": "1.0.0-beta.23"
 }
