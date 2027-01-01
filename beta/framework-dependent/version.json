@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.25-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.26-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.25/FlowStudio-1.0.0-beta.25-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.26/FlowStudio-1.0.0-beta.26-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "c27dad56fc562a26e320d64086f8c8ef088efab553dc55c1d6d27b4353cd6f2e",
+  "exeSha256": "5749e0c11dc3f80f3498020d9df3d342dfa7c25204e36323827004ed14d5bf72",
   "exeSizeBytes": 236544,
   "filesCount": 425,
-  "filesSha256": "7191534ab18761d2fff1b660567e36e26b1f7ca91abdc811fd585a4a98ab9dcc",
+  "filesSha256": "6ac7e4bb1aa0d6329a6b491d3898f567ab9eca1d5a1441eacb512814ab8d06a9",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2027-01-01T19:32:29+09:00",
+  "publishedAt": "2027-01-02T07:55:43+09:00",
   "releaseNotes": {
-    "en": "Equipment changes can now be applied to an existing Flow project, and a variable, signal, lock or function can be renamed everywhere it is used. Fixes the variable table clearing the retain setting. The equipment engine API stays at v16, as in beta.24.",
-    "ko": "설비를 고친 뒤 작업하던 Flow 프로젝트에 설비 변경만 반영하고, 변수·신호·잠금·함수의 이름을 쓰는 곳까지 한꺼번에 바꿀 수 있습니다. 변수 표를 고치면 값 유지 설정이 지워지던 문제를 고쳤습니다. 설비 엔진은 beta.24와 같은 API v16입니다."
+    "en": "Adds a connection check to flowctl that reads FANUC R[] registers over EtherNet/IP (fanuc read, fanuc write). It was tested with a fake robot only, not yet with RoboGuide or a real robot. The Studio features and the equipment engine API v16 are the same as in beta.25.",
+    "ko": "flowctl에 FANUC 로봇의 R[] 레지스터를 EtherNet/IP로 읽어 보는 연결 확인 명령(fanuc read, fanuc write)을 추가했습니다. 가짜 로봇으로만 시험했고 RoboGuide와 실제 로봇은 확인 전입니다. Studio 화면과 설비 엔진(API v16)은 beta.25와 같습니다."
   },
-  "releaseTag": "v1.0.0-beta.25",
+  "releaseTag": "v1.0.0-beta.26",
   "schemaVersion": 1,
-  "sha256": "f475abd379eeb998a638a54c42f36b09dd65e7fa97b3ee8768337f7dbe3f7d70",
-  "signature": "b8eb25316693596299324fc0746384efbccbb4766606af45a54b9d22d122dc5d6cc3f3867b01fd7e1ce78cd414cca578792ad6d725f3da579e6cc1606023808c",
+  "sha256": "5cbdc1c056d8882b1f1c82eddc173ff4419a0137bdde5917971854865822a907",
+  "signature": "b1de46b6261d7ba78430a40681343c45421f013c16c41c5071eb2dd49a5898f60a71a1180893e996a420fc0589977a45f5d86d9f93a0b782915ba5923a7d2d11",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 7638030,
-  "version": "1.0.0-beta.25"
+  "sizeBytes": 7748253,
+  "version": "1.0.0-beta.26"
 }
