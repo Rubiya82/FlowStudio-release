@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.23-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.24-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.23/FlowStudio-1.0.0-beta.23-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.24/FlowStudio-1.0.0-beta.24-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "a48bacfe6bd7dfeaf7ad0c00bdc9969f15ff5bd6733e85c49c5c5c8c90e1ada3",
+  "exeSha256": "4c08f9452680b33d6f9a49bb2ab016d3023316d314d884059620b74935414eb3",
   "exeSizeBytes": 236544,
   "filesCount": 425,
-  "filesSha256": "77f7215645258740afdab9ab7754762a191ea5ab832045396687427d8b6fbe37",
+  "filesSha256": "215b9ff763ed300fc74e97f9e4c08b25f8b3481eb1f301a8e2a2915b6ba9dab9",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2026-12-31T15:23:56+09:00",
+  "publishedAt": "2027-01-01T12:40:30+09:00",
   "releaseNotes": {
-    "en": "STEP machine simulation gains material physics, per-part colliders, a cylinder tab and sensor fault tests. Fixes the update TLS error shown when the certificate revocation server cannot be reached. The equipment engine API stays at v16, as in beta.22.",
-    "ko": "STEP 설비 시뮬레이션에 자재 물리, 부품별 콜라이더, 실린더 탭과 감지 고장 시험을 더했고, 인증서 확인 서버에 접속하지 못할 때 나던 업데이트 TLS 오류를 고쳤습니다. 설비 엔진은 beta.22와 같은 API v16입니다."
+    "en": "The flow graph now shows running, waiting, paused, failed and last positions with their own colours and symbols, adds a button that jumps to each stop, and optional neon and flowing-wire effects. The equipment engine API stays at v16, as in beta.23.",
+    "ko": "그래프에서 실행 중, 대기, 일시정지, 오류, 마지막 위치를 색과 기호로 구분하고, 멈춘 위치로 바로 가는 단추와 네온·흐르는 선 효과를 더했습니다. 설비 엔진은 beta.23과 같은 API v16입니다."
   },
-  "releaseTag": "v1.0.0-beta.23",
+  "releaseTag": "v1.0.0-beta.24",
   "schemaVersion": 1,
-  "sha256": "26a7012af25270c43d698cebd65d751df0532dcf32729aba97c8a26a7c900c06",
-  "signature": "5fac949dddab2e1eacf6b688218ca4d425c2db14c3e3f62ca2cc4c1bac67a0901bb617ff8717ddeecb2a1b660788490b6961aa3a19d83a48c35037475ea6ca91",
+  "sha256": "a0e964d097eacce4d4c9695acf057b731e8c59e7208eb1be4aa85ae4c4b7f84c",
+  "signature": "b7fe2c44ec081f5a4adbad885a4bd82e5a170911c25fb8f39ab4e1cf3a4a02ef685b907edc588438ea3705e9bb70e2dde0d0b12d76caf6d04a3c0239741eb0d2",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 7546670,
-  "version": "1.0.0-beta.23"
+  "sizeBytes": 7569430,
+  "version": "1.0.0-beta.24"
 }
