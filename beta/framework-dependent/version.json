@@ -1,28 +1,28 @@
 {
   "appDir": "FlowStudio",
-  "assetName": "FlowStudio-1.0.0-beta.24-win-x64.zip",
+  "assetName": "FlowStudio-1.0.0-beta.25-win-x64.zip",
   "channel": "beta",
   "deployment": "framework-dependent",
-  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.24/FlowStudio-1.0.0-beta.24-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/FlowStudio-release/releases/download/v1.0.0-beta.25/FlowStudio-1.0.0-beta.25-win-x64.zip",
   "exePath": "FlowStudio/FlowStudio.exe",
-  "exeSha256": "4c08f9452680b33d6f9a49bb2ab016d3023316d314d884059620b74935414eb3",
+  "exeSha256": "c27dad56fc562a26e320d64086f8c8ef088efab553dc55c1d6d27b4353cd6f2e",
   "exeSizeBytes": 236544,
   "filesCount": 425,
-  "filesSha256": "215b9ff763ed300fc74e97f9e4c08b25f8b3481eb1f301a8e2a2915b6ba9dab9",
+  "filesSha256": "7191534ab18761d2fff1b660567e36e26b1f7ca91abdc811fd585a4a98ab9dcc",
   "keyId": "flowstudio-release-2026",
   "platform": "windows-x64",
   "product": "FlowStudio",
   "published": true,
-  "publishedAt": "2027-01-01T12:40:30+09:00",
+  "publishedAt": "2027-01-01T19:32:29+09:00",
   "releaseNotes": {
-    "en": "The flow graph now shows running, waiting, paused, failed and last positions with their own colours and symbols, adds a button that jumps to each stop, and optional neon and flowing-wire effects. The equipment engine API stays at v16, as in beta.23.",
-    "ko": "그래프에서 실행 중, 대기, 일시정지, 오류, 마지막 위치를 색과 기호로 구분하고, 멈춘 위치로 바로 가는 단추와 네온·흐르는 선 효과를 더했습니다. 설비 엔진은 beta.23과 같은 API v16입니다."
+    "en": "Equipment changes can now be applied to an existing Flow project, and a variable, signal, lock or function can be renamed everywhere it is used. Fixes the variable table clearing the retain setting. The equipment engine API stays at v16, as in beta.24.",
+    "ko": "설비를 고친 뒤 작업하던 Flow 프로젝트에 설비 변경만 반영하고, 변수·신호·잠금·함수의 이름을 쓰는 곳까지 한꺼번에 바꿀 수 있습니다. 변수 표를 고치면 값 유지 설정이 지워지던 문제를 고쳤습니다. 설비 엔진은 beta.24와 같은 API v16입니다."
   },
-  "releaseTag": "v1.0.0-beta.24",
+  "releaseTag": "v1.0.0-beta.25",
   "schemaVersion": 1,
-  "sha256": "a0e964d097eacce4d4c9695acf057b731e8c59e7208eb1be4aa85ae4c4b7f84c",
-  "signature": "b7fe2c44ec081f5a4adbad885a4bd82e5a170911c25fb8f39ab4e1cf3a4a02ef685b907edc588438ea3705e9bb70e2dde0d0b12d76caf6d04a3c0239741eb0d2",
+  "sha256": "f475abd379eeb998a638a54c42f36b09dd65e7fa97b3ee8768337f7dbe3f7d70",
+  "signature": "b8eb25316693596299324fc0746384efbccbb4766606af45a54b9d22d122dc5d6cc3f3867b01fd7e1ce78cd414cca578792ad6d725f3da579e6cc1606023808c",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 7569430,
-  "version": "1.0.0-beta.24"
+  "sizeBytes": 7638030,
+  "version": "1.0.0-beta.25"
 }
